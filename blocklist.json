@@ -1,0 +1,95 @@
+{
+  "_comment": "AI Content Blocker community blocklist. Submit additions via GitHub PR. Verify all entries before adding — false positives hurt real creators.",
+  "version": "1.0.0",
+  "updated": "2025-01-01",
+  "channels": {
+    "youtube": [
+      { "id": "UCq-Fj5jknLsUf-MWSy4_brA", "name": "Udio Official",        "handle": "@udiomusic",      "category": "ai_music",   "notes": "Official channel for Udio AI music generator" },
+      { "id": "UCOqa6oIHzZA4yGqD5bWFI0g", "name": "Suno AI",               "handle": "@SunoAI",         "category": "ai_music",   "notes": "Official channel for Suno AI music generator" },
+      { "id": "UCXvUrVPTBXm8P0lbNpBqsGQ", "name": "AI Music Zone",         "handle": "@AIMusicZone",    "category": "ai_music",   "notes": "Exclusively AI-generated music uploads" },
+      { "id": "UC3a-Gb4IDTnMoYDsHbDiEaA", "name": "MusicGen AI",           "handle": "@MusicGenAI",     "category": "ai_music",   "notes": "AI music generation demos and full tracks" },
+      { "id": "UCkzW5JSFwvKRjXABI-UTAkQ", "name": "AI Music Factory",      "handle": "@AIMusicFactory", "category": "ai_music",   "notes": "High-volume AI music upload channel" },
+      { "id": "UCiT9RITQ9PW6BhXK0y2jaeg", "name": "Midjourney Guide",      "handle": "@MidjourneyGuide","category": "ai_art",    "notes": "Midjourney tutorials and AI image showcases" },
+      { "id": "UC_kT70YFKP8o7MKKkBF8LKQ", "name": "AI Art Academy",        "handle": "@AIArtAcademy",   "category": "ai_art",    "notes": "AI image generation tutorials and galleries" },
+      { "id": "UCiefkHdBBJYzNHJtQBYwWaA", "name": "Stable Diffusion Art",  "handle": "@StableDiffArt",  "category": "ai_art",    "notes": "Stable Diffusion art generation" },
+      { "id": "UCzmYPO-KGMmEX2FQVMHiI7A", "name": "Runway ML Official",    "handle": "@RunwayML",       "category": "ai_video",  "notes": "Official Runway video generation channel" },
+      { "id": "UCVNSYTDBSBnkMy8e8CBKLQA", "name": "Sora Demos",            "handle": "@SoraDemos",      "category": "ai_video",  "notes": "Sora AI video generation demonstrations" },
+      { "id": "UC05HJnq5BELCy_9WsSc7d4w", "name": "AI Video Creator",      "handle": "@AIVideoCreator", "category": "ai_video",  "notes": "Faceless AI video content channel" },
+      { "id": "UCg6gPGh8HU2U6CqCaAbzNpg", "name": "Faceless AI Channel",   "handle": "@FacelessAI",     "category": "faceless",  "notes": "Verified faceless AI-narrated content" },
+      { "id": "UC9-y-6csu5WGm29I7JiwpnA", "name": "Computerphile",         "handle": "@Computerphile",  "category": "ai_education", "notes": "EDUCATION — about AI/computers, NOT AI-generated content. Do NOT block. Listed here to prevent accidental community additions.", "_exclude": true },
+      { "id": "UCoxcjq-8xIDTYp3uz647V5A", "name": "Numberphile",           "handle": "@Numberphile",    "category": "ai_education", "notes": "EDUCATION — Not AI-generated. Listed to prevent false community additions.", "_exclude": true }
+    ],
+    "tiktok": [
+      { "handle": "@aimusic.official",  "category": "ai_music",  "notes": "AI music uploads only" },
+      { "handle": "@sunoai.music",      "category": "ai_music",  "notes": "Suno AI music content" },
+      { "handle": "@udio.music",        "category": "ai_music",  "notes": "Udio AI music content" },
+      { "handle": "@aiartdaily",        "category": "ai_art",    "notes": "Daily AI art generation posts" },
+      { "handle": "@midjourneyart",     "category": "ai_art",    "notes": "Midjourney art content" },
+      { "handle": "@facelesschannel",   "category": "faceless",  "notes": "Verified AI-narrated faceless content" }
+    ],
+    "spotify": [
+      { "name": "Suno AI",           "category": "ai_music", "notes": "Tracks generated with Suno" },
+      { "name": "Udio Music",        "category": "ai_music", "notes": "Tracks generated with Udio" },
+      { "name": "AI Music",          "category": "ai_music", "notes": "Generic AI music upload artist" },
+      { "name": "Boomy Music",       "category": "ai_music", "notes": "Boomy AI-generated tracks" },
+      { "name": "Mubert",            "category": "ai_music", "notes": "Mubert AI music service uploads" },
+      { "name": "Soundraw AI",       "category": "ai_music", "notes": "Soundraw AI music uploads" },
+      { "name": "AIVA",              "category": "ai_music", "notes": "AIVA AI composition service" },
+      { "name": "Loudly AI",         "category": "ai_music", "notes": "Loudly AI music platform uploads" }
+    ],
+    "twitter": [
+      { "handle": "@midjourney",       "category": "ai_art",   "notes": "Official Midjourney account" },
+      { "handle": "@runwayml",         "category": "ai_video", "notes": "Official Runway account" },
+      { "handle": "@suno_ai",          "category": "ai_music", "notes": "Official Suno account" },
+      { "handle": "@udio_music",       "category": "ai_music", "notes": "Official Udio account" },
+      { "handle": "@openai",           "category": "ai_company","notes": "OpenAI official — posts AI-generated demos" },
+      { "handle": "@stability_ai",     "category": "ai_company","notes": "Stability AI — posts SD examples" }
+    ]
+  },
+  "domains": [
+    { "domain": "suno.ai",              "category": "ai_music",   "notes": "Suno AI music generator" },
+    { "domain": "udio.com",             "category": "ai_music",   "notes": "Udio AI music generator" },
+    { "domain": "aiva.ai",              "category": "ai_music",   "notes": "AIVA AI composition" },
+    { "domain": "boomy.com",            "category": "ai_music",   "notes": "Boomy AI music" },
+    { "domain": "mubert.com",           "category": "ai_music",   "notes": "Mubert AI music" },
+    { "domain": "soundraw.io",          "category": "ai_music",   "notes": "Soundraw AI music" },
+    { "domain": "loudly.com",           "category": "ai_music",   "notes": "Loudly AI music" },
+    { "domain": "midjourney.com",       "category": "ai_image",   "notes": "Midjourney image generation" },
+    { "domain": "ideogram.ai",          "category": "ai_image",   "notes": "Ideogram AI image generation" },
+    { "domain": "leonardo.ai",          "category": "ai_image",   "notes": "Leonardo AI image generation" },
+    { "domain": "playground.ai",        "category": "ai_image",   "notes": "Playground AI image generation" },
+    { "domain": "nightcafe.studio",     "category": "ai_image",   "notes": "NightCafe AI art generator" },
+    { "domain": "dreamstudio.ai",       "category": "ai_image",   "notes": "DreamStudio (Stability AI)" },
+    { "domain": "stablediffusionweb.com","category": "ai_image",  "notes": "Stable Diffusion web UI" },
+    { "domain": "craiyon.com",          "category": "ai_image",   "notes": "Craiyon (formerly DALL-E mini)" },
+    { "domain": "firefly.adobe.com",    "category": "ai_image",   "notes": "Adobe Firefly AI generation" },
+    { "domain": "runwayml.com",         "category": "ai_video",   "notes": "Runway AI video generation" },
+    { "domain": "pika.art",             "category": "ai_video",   "notes": "Pika AI video generation" },
+    { "domain": "lumalabs.ai",          "category": "ai_video",   "notes": "Luma Dream Machine" },
+    { "domain": "hailuoai.video",       "category": "ai_video",   "notes": "Hailuo AI video generation" },
+    { "domain": "writesonic.com",       "category": "ai_writing", "notes": "AI article writing service" },
+    { "domain": "jasper.ai",            "category": "ai_writing", "notes": "Jasper AI writing tool" },
+    { "domain": "copy.ai",              "category": "ai_writing", "notes": "Copy.ai writing tool" },
+    { "domain": "rytr.me",              "category": "ai_writing", "notes": "Rytr AI writing" },
+    { "domain": "anyword.com",          "category": "ai_writing", "notes": "Anyword AI writing" },
+    { "domain": "articleforge.com",     "category": "ai_spam",    "notes": "Automated AI article generation at scale" },
+    { "domain": "kafkai.com",           "category": "ai_spam",    "notes": "AI article farm service" },
+    { "domain": "hypotenuse.ai",        "category": "ai_writing", "notes": "Hypotenuse AI content generation" },
+    { "domain": "texta.ai",             "category": "ai_spam",    "notes": "AI SEO article generator" },
+    { "domain": "autoblogging.ai",      "category": "ai_spam",    "notes": "Automated AI blog content generator" }
+  ],
+  "keywords": [
+    { "keyword": "suno",         "category": "ai_music", "notes": "Suno music tool name — watch for false positives on Japanese proper nouns" },
+    { "keyword": "udio",         "category": "ai_music", "notes": "Udio music tool name" },
+    { "keyword": "hailuo",       "category": "ai_video", "notes": "Hailuo AI video" },
+    { "keyword": "kling ai",     "category": "ai_video", "notes": "Kling AI video generation" },
+    { "keyword": "runway gen-3", "category": "ai_video", "notes": "Runway Gen-3 model" }
+  ],
+  "_schema_version": "1.0",
+  "_notes": [
+    "Entries with _exclude:true are documented false-positive risks — do NOT block these.",
+    "domain entries should contain only the root domain, no protocol or path.",
+    "keyword entries supplement the bundled list in utils.js — add tool names here, not generic words.",
+    "category values: ai_music, ai_image, ai_video, ai_writing, ai_spam, ai_art, ai_company, faceless, ai_education"
+  ]
+}
